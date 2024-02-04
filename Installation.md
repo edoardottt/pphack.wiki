@@ -26,5 +26,5 @@ make build
 ### Verify pphack is installed correctly
 
 ```console
-pphack -v
+pphack -h
 ```
