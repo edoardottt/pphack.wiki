@@ -1,6 +1,6 @@
 ### Welcome to the pphack wiki!
 
-**pphack is a CLI tool to scan for client-side prototype pollution vulnerabilities.**
+**pphack is a CLI tool for scanning websites for client-side prototype pollution vulnerabilities.**
 
 Learn about this type of vulnerability here: [Portswigger - prototype-pollution/client-side](https://portswigger.net/web-security/prototype-pollution/client-side)
 
