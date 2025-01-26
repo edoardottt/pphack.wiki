@@ -66,6 +66,13 @@ pphack -u https://edoardottt.github.io/pp-test/ -js "console.log(3)"
 pphack -u https://edoardottt.github.io/pp-test/ -jsf custom.js
 ```
 
+**Set custom headers**
+```console
+pphack -u https://edoardottt.github.io/pp-test/ -H Test:test,abc:xyz
+```
+
+n.b: GitHub Pages uses preflight header access requests, which in certain cases can break prototype pollution detection. 
+
 **Write output in a file**
 ```console
 pphack -u https://edoardottt.github.io/pp-test/ -o result.txt
