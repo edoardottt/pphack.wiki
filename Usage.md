@@ -24,6 +24,11 @@ pphack -l targets.txt
 cat targets.txt | pphack
 ```
 
+**Automatic Exploitation**
+```console
+pphack -u https://edoardottt.github.io/pp-test/ -e
+```
+
 **Change the concurrency level (default 50)**
 ```console
 pphack -u https://edoardottt.github.io/pp-test/ -c 20
@@ -55,7 +60,7 @@ Default is random (e.g. `nqapst`)
 pphack -u https://edoardottt.github.io/pp-test/ -p injection
 ```
 
-**Run custom Javascript on target (to verify the target is vulnerable)**  
+**Run custom Javascript on target (to verify if the target is vulnerable)**  
 Default is `window.` + payload (e.g. `window.nqapst`)
 ```console
 pphack -u https://edoardottt.github.io/pp-test/ -js "console.log(3)"
